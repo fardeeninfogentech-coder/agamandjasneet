@@ -3,18 +3,14 @@ import { NextResponse } from "next/server";
 
 export const runtime = "nodejs";
 
-const RSVP_EVENTS = new Set([
-  "Welcome Lunch",
-  "Mehendi & Sangeet",
-  "Wedding",
-  "After-party",
-]);
-
 export async function POST(request) {
   try {
-    const body = await request.json();
-
-    const { name, countryCode, phone, events, cannotAttend } = body;
+    const formData = await request.formData();
+    const name = formData.get("name");
+    const countryCode = formData.get("countryCode");
+    const phone = formData.get("phone");
+    const cannotAttendValue = formData.get("cannotAttend");
+    const aadhaar = formData.get("aadhaar");
 
     if (
       typeof name !== "string" ||
@@ -23,16 +19,32 @@ export async function POST(request) {
       !countryCode.trim() ||
       typeof phone !== "string" ||
       !phone.trim() ||
-      !Array.isArray(events) ||
-      !events.every((event) => RSVP_EVENTS.has(event)) ||
-      (cannotAttend !== true && events.length === 0) ||
-      (cannotAttend === true && events.length > 0)
+      (cannotAttendValue !== "true" && cannotAttendValue !== "false") ||
+      !(aadhaar instanceof File)
     ) {
       return NextResponse.json(
         { message: "Please fill in all required fields." },
         { status: 400 },
       );
     }
+
+    const allowedTypes = new Set([
+      "application/pdf",
+      "image/jpeg",
+      "image/png",
+    ]);
+    if (
+      !allowedTypes.has(aadhaar.type) ||
+      aadhaar.size === 0 ||
+      aadhaar.size > 5 * 1024 * 1024
+    ) {
+      return NextResponse.json(
+        { message: "Upload a non-empty PDF, JPG or PNG smaller than 5 MB." },
+        { status: 400 },
+      );
+    }
+
+    const cannotAttend = cannotAttendValue === "true";
 
     if (!process.env.EMAIL_USER || !process.env.EMAIL_PASS) {
       return NextResponse.json(
@@ -60,8 +72,14 @@ New Wedding RSVP
 Name: ${name.trim()}
 Phone: ${countryCode.trim()} ${phone.trim()}
 Attendance: ${cannotAttend ? "Unable to attend" : "Attending"}
-Events: ${cannotAttend ? "None" : events.join(", ")}
       `,
+      attachments: [
+        {
+          filename: aadhaar.name,
+          content: Buffer.from(await aadhaar.arrayBuffer()),
+          contentType: aadhaar.type,
+        },
+      ],
     });
 
     return NextResponse.json(

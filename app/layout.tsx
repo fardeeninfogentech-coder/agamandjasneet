@@ -15,19 +15,19 @@ const geistMono = Geist_Mono({
 
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://sargunwedskopal-allevents.vercel.app/"),
+  metadataBase: new URL("https://jasneetandagam.vercel.app/"),
 
   openGraph: {
-    title: "Sargun Singh Kamboj & Kopal Kaur Ajmani",
-    description: "Join as they begin their forever. 26, 27, 28 & 29 November, 2026",
-    url: "https://sargunwedskopal-allevents.vercel.app/",
+    title: "Picture abhi baaki hai, mere dost! ",
+    description: "With love, laughter & a lifetime of us. Agam & Jasneet ❤️",
+    url: "https://jasneetandagam.vercel.app/",
     siteName: "InviteArc",
     images: [
       {
         url: "/og.jpg",
         width: 1200,
         height: 630,
-        alt: "Sargun Singh Kamboj & Kopal Kaur Ajmani ",
+        alt: "Picture abhi baaki hai, mere dost! ",
       }, 
     ],
     type: "website",
@@ -36,13 +36,13 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Sargun Singh Kamboj & Kopal Kaur Ajmani",
-    description: "Join as they begin their forever. 26, 27, 28 & 29 November, 2026",
+    title: "Picture abhi baaki hai, mere dost! ",
+    description: "With love, laughter & a lifetime of us. Agam & Jasneet ❤️",
     images: ["/og.jpg"],
   },
 
  other: {
-    "og:image:secure_url": "https://sargunwedskopal-allevents.vercel.app/og.jpg",
+    "og:image:secure_url": "https://jasneetandagam.vercel.app/og.jpg",
     "og:image:type": "image/jpg",
   },
 

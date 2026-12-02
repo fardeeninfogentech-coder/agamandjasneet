@@ -44,40 +44,38 @@ export default function Home() {
   const events = [
     {
       title_ceremony: "Haldi and Mehndi",
-      image: "/assets/mehandi.webp",
-      venue_address: <>Thursday, November 26th 2026 <br />  At our residence (Gobind Farm) <br /> 11:00 am Onwards</>,
-      link: "https://maps.app.goo.gl/aCyLozjyV2UkoXVL7?g_st=ac",
+      image: "/assets/haldi.webp",
+      venue_address: <>Sunday, February 6th 2027<br />  Ramada Hotel  <br /> Lucknow, Khambhar Khera, U.P<br /> 12:00 pm Onwards</>,
+      link: "https://maps.app.goo.gl/diwpsFwWqM1JhtyK9",
     },
 
     {
-      title_ceremony: "Jago",
-      image: "/assets/jago_amul.png",
-      venue_address: <>Thursday, November 26th 2026 <br />  At our residence (Gobind Farm) <br /> 7:00 pm Onwards</>,
-      link: "https://maps.app.goo.gl/aCyLozjyV2UkoXVL7?g_st=ac",
+      title_ceremony: "Sangeet",
+      image: "/assets/sangeet.webp",
+      venue_address: <>Sunday, February 6th 2027<br />  Ramada Hotel  <br /> Lucknow, Khambhar Khera, U.P<br /> 8:00 pm Onwards</>,
+      link: "https://maps.app.goo.gl/diwpsFwWqM1JhtyK9",
     },
 
-    {
-      title_ceremony: "Shagan",
-      image: "/assets/shagan.webp",
-      venue_address: <>Friday, November 27th 2026 <br />  At our residence (Gobind Farm) <br /> 11:00 am Onwards</>,
-      link: "https://maps.app.goo.gl/aCyLozjyV2UkoXVL7?g_st=ac",
-    },
+    // {
+    //   title_ceremony: "Shagan",
+    //   image: "/assets/shagan.webp",
+    //   venue_address: <>Friday, November 27th 2026 <br />  At our residence (Gobind Farm) <br /> 11:00 am Onwards</>,
+    //   link: "https://maps.app.goo.gl/aCyLozjyV2UkoXVL7?g_st=ac",
+    // },
 
-    {
-      title_ceremony: "Ring ceremony",
-      image: "/assets/ring_amul.png",
-      venue_address: <>Friday, November 27th 2026 <br /> Hotel Pasricha - Banquets & Lawns <br /> 8:00 pm Onwards</>,
-      link: "https://maps.app.goo.gl/8V9hVAr9Tz9qoQey7",
-    },
+    // {
+    //   title_ceremony: "Ring ceremony",
+    //   image: "/assets/ring_amul.png",
+    //   venue_address: <>Friday, November 27th 2026 <br /> Hotel Pasricha - Banquets & Lawns <br /> 8:00 pm Onwards</>,
+    //   link: "https://maps.app.goo.gl/8V9hVAr9Tz9qoQey7",
+    // },
 
     {
       title_ceremony: "Anand Karaj",
       image: "/assets/anand_amul.png",
-      venue_address: <>Saturday, November 28th 2026 <br /> GURUDWARA SINGH SABHA, BILHARI <br /> 11:30 am Onwards</>,
-      link: "https://maps.app.goo.gl/J8xLdsUC1PTdgQrN9",
-      title_ceremony2: "Followed by Lunch",
-      venue_address2: <>Saturday, November 28th 2026 <br /> Tulip Hall, Hotel Pasricha <br /> 2:00 pm Onwards</>,
-      link2: "https://maps.app.goo.gl/8V9hVAr9Tz9qoQey7",
+      venue_address: <>Monday, February 7th 2027<br />Aashiyana Gurudwara<br />1, near of Gurudwara Road, <br />behind  petrol pump, Sector M, <br />Ashiyana, Lucknow, U.P <br />  10:30 am Onwards</>,
+      link: "https://maps.app.goo.gl/1Mqf5hy3Ur43q4ry6",
+
     },
 
     //  {
@@ -88,12 +86,12 @@ export default function Home() {
     // },
 
 
-    {
-      title_ceremony: "Reception",
-      image: "/assets/reception_amul.png",
-      venue_address: <>Sunday, November 29th 2026 <br />  Hotel Vijan Mahal <br /> 7:00 pm Onwards</>,
-      link: "https://maps.app.goo.gl/LjvpmNbS5qAAc91Q7",
-    },
+    // {
+    //   title_ceremony: "Reception",
+    //   image: "/assets/reception_amul.png",
+    //   venue_address: <>Sunday, November 29th 2026 <br />  Hotel Vijan Mahal <br /> 7:00 pm Onwards</>,
+    //   link: "https://maps.app.goo.gl/LjvpmNbS5qAAc91Q7",
+    // },
 
 
   ];
@@ -164,11 +162,11 @@ export default function Home() {
           <h2 className="text-[#AE633A] text-center leading-tight text-xl md:text-5xl lg:text-[80px] pb-120
                           md:pb-350 lg:pb-470 3xl:pb-550 flex flex-col items-center gap-y-0 lg:gap-y-5">
 
-            <span className="font-playfair-display italic">Sargun Singh Kamboj </span>
+            <span className="font-playfair-display italic">Jasneet Kaur </span>
 
             <span className="font-playfair-display text-base md:text-2xl lg:text-[38px] tracking-widest font-cormorant italic">WEDS</span>
 
-            <span className="font-playfair-display italic">Kopal Kaur Ajmani</span>
+            <span className="font-playfair-display italic">Agam Singh</span>
 
           </h2>
 
@@ -178,18 +176,18 @@ export default function Home() {
             </h2>
 
             <Image
-              src="/assets/khanda.webp"
+              src="/assets/onkar2.webp"
               alt="idol" width={100} height={100}
-              className="w-20 h-25 md:w-40 md:h-40 lg:w-40 lg:h-42 object-cover" />
+              className="w-30 h-25 lg:w-45 lg:h-38 object-cover" />
 
             <h2 className="text-[#15528A] text-sm md:text-xl lg:text-3xl md:pt-8 font-playfair-display">
-              With the blessings of Waheguru Ji
+              With the heavenly blessings of our late grandparents: <br /> Sdn. Parvinder Kaur & Sd. Harjit Singh Kohli
             </h2>
 
             <hr className="w-16 lg:w-24 border-[#15528A] my-2 md:my-4" />
-            <h2 className="text-[#15528A] text-xs md:text-lg lg:text-[26px] font-playfair-display">
-              {/* Sardarni Surinder Kaur Kamboj */}
-              Grandmother Sardarni Surinder Kaur Kamboj and Kamboj Brothers
+            <h2 className="text-[#15528A] text-[17px] md:text-lg lg:text-[26px] font-playfair-display">
+
+              The Kohli Family
             </h2>
           </div>
 
@@ -198,30 +196,28 @@ export default function Home() {
               INVITES
             </h2>
 
-            <p className="text-[#15528A] font-playfair-display text-sm md:text-xl lg:text-3xl mt-6">
+            <p className="text-[#15528A] font-playfair-display text-[17px] md:text-xl lg:text-3xl mt-6">
               you to join us in the wedding celebrations of
             </p>
 
             <h2 className="text-[#15528A] font-playfair-display text-center mt-14 text-4xl md:text-6xl lg:text-[100px] leading-tight font-medium">
-              Sargun Singh Kamboj
+              Jasneet Kaur
             </h2>
-            <p className="text-[#15528A] font-playfair-display text-sm md:text-xl lg:text-3xl mt-4">
-              Grandson of Sardarni Surinder Kaur Kamboj
-            </p>
-            <p className="text-[#15528A] font-playfair-display text-sm md:text-xl lg:text-3xl mt-4">
-              S/O <br /> Sardarni Gurjeet Kaur Kamboj and Sardar Rishi Raman Singh Kamboj
+
+            <p className="text-[#15528A] font-playfair-display text-[17px] md:text-xl lg:text-3xl mt-4">
+              D/O <br /> Manjeet Sigh Kohli and Mother Paramjeet Kaur
             </p>
 
             <h2 className="text-[#15528A] font-playfair-display text-center mt-4 text-4xl md:text-6xl lg:text-[100px] leading-tight font-medium">
               <span className="text-[#15528A] font-playfair-display text-center lg:mt-10 mt-0 text-4xl md:text-6xl lg:text-[100px] leading-tight">
-                & </span>   <br /> Kopal Kaur Ajmani
+                & </span>   <br /> Agam Singh
             </h2>
 
-            <p className="text-[#15528A] font-playfair-display text-sm md:text-xl lg:text-3xl mt-4">
-              D/O <br /> Sardarni Ranu Ajmani and Sardar Narendra Singh Ajmani
+            <p className="text-[#15528A] font-playfair-display text-[17px] md:text-xl lg:text-3xl mt-4">
+              S/O <br /> Mahinder Pal Singh and Mother Harneet Kaur
             </p>
 
-            <p className="text-[#15528A] font-playfair-display text-sm md:text-xl lg:text-3xl mt-8">
+            <p className="text-[#15528A] font-playfair-display text-[17px] md:text-xl lg:text-3xl mt-8">
               On the following events
             </p>
           </div>
@@ -249,30 +245,7 @@ export default function Home() {
                     See the route
                   </a>
 
-                  {event.title_ceremony2 && (
-                    <>
-                      <h2 className="text-[#15528A] font-playfair-display text-[17px] md:text-xl lg:text-[26px] mt-4">
-                        {event.title_ceremony2}
-                      </h2>
 
-                      <p className="text-[#15528A] font-playfair-display text-sm md:text-base mt-2">
-                        <span className="text-sm md:text-base lg:text-xl">
-                          {event.venue_address2}
-                        </span>
-                      </p>
-
-                      {event.link2 && (
-                        <a
-                          href={event.link2}
-                          className="text-[#15528A] underline md:text-sm text-[12px] mt-2 font-playfair-display"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                        >
-                          See the route
-                        </a>
-                      )}
-                    </>
-                  )}
 
                 </div>
               ))}
@@ -283,20 +256,14 @@ export default function Home() {
           <div className="relative flex flex-col items-center pt-30 lg:pt-50 3xl:pt-90 3xl:gap-60">
             {/* Center Text */}
             {/* <div className="absolute flex flex-col justify-center text-center md:mb-0 lg:mb-0 md:top-50 lg:top-84 3xl:top-152"> */}
-            <div className="absolute left-0 right-0 w-full flex flex-col items-center justify-center text-center md:mb-0 lg:mb-0 md:top-50 lg:top-84 3xl:top-152 -mt-10">
-              <p className="font-parisienne-regular font-medium text-2xl md:text-2xl lg:text-[70px] text-[#0064BF]">
-                With <br />Love From
+            <div className="absolute left-0 right-0 w-full flex flex-col items-center justify-center text-center md:mb-0 lg:mb-0 md:top-50 lg:top-84 3xl:top-152">
+              <p className="font-Cormorant font-semibold text-lg md:text-2xl lg:text-[38px] text-[#0064BF]">
+                MEET THE
               </p>
 
-              <p className="text-[#15528A] font-eb-garamond text-sm md:text-xl lg:text-3xl mt-4 lg:px-150 px-25 md:px-60">
-                {/* Thank you for being part of our journey.
-                Your presence makes this celebration truly
-                meaningful, and we look forward to sharing
-                these cherished moments with you. */}
-                Sardar Pradeep Singh Kamboj <br/>
-Sardar Vikram Singh Kamboj  <br/>
-Sardar Rishi Raman Singh Kamboj
-              </p>
+              <h2 className="text-6xl md:text-7xl lg:text-[130px] text-center text-[#6CB9FF] lg:pt-12 font-cormorant-upright lg:leading-18 md:leading-8 leading-6 pt-6">
+                <span className="text-[#15528A] font-cormorant-upright">Bride</span> <br /> & <br /> <span className="text-[#15528A]">Groom</span>
+              </h2>
             </div>
             <Image
               src="/assets/couple.webp"
@@ -316,21 +283,28 @@ Sardar Rishi Raman Singh Kamboj
         
         </div>
       </div> */}
+      <div className="relative w-full">
+        <picture className="block w-full">
+          <source
+            media="(min-width: 768px)"
+            srcSet="/assets/bg_three.webp"
+          />
 
+          <img
+            src="/assets/respo_three.webp"
+            alt=""
+            className="block w-full h-auto"
+          />
+        </picture>
 
-      <div className="hidden md:block bg-[url('/assets/bg_three.webp')] bg-cover bg-no-repeat bg-center">
-        <div className="lg:h-330 md:h-180 flex pt-80 justify-center">
-          <img src="/assets/logo_n.png" alt="logo" className="w-32 h-48 md:w-40 lg:w-60" />
-        </div>
+        {/* Center Logo */}
+        <img
+          src="/assets/logo.png"
+          alt="logo"
+          className="absolute top-1/5 md:top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-32 h-45 md:w-30 lg:w-60 object-contain"
+        />
       </div>
 
-
-      {/* mobile visible section */}
-      <div className="md:hidden bg-[url('/assets/respo_three.webp')] bg-cover bg-no-repeat">
-        <div className="h-230 flex  justify-center pt-50">
-          <img src="/assets/logo_n.png" alt="logo" className="w-40 h-36" />
-        </div>
-      </div>
 
 
       <MarriageCountdown />

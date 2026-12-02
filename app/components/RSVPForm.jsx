@@ -73,7 +73,6 @@ export default function RSVPForm() {
       submission.append("name", formData.name.trim());
       submission.append("countryCode", formData.countryCode);
       submission.append("phone", formData.phone.trim());
-      submission.append("cannotAttend", String(formData.cannotAttend));
       submission.append("aadhaar", aadhaarFile);
 
       const response = await fetch("/api/rsvp", {

@@ -9,7 +9,6 @@ export async function POST(request) {
     const name = formData.get("name");
     const countryCode = formData.get("countryCode");
     const phone = formData.get("phone");
-    const cannotAttendValue = formData.get("cannotAttend");
     const aadhaar = formData.get("aadhaar");
 
     if (
@@ -19,7 +18,6 @@ export async function POST(request) {
       !countryCode.trim() ||
       typeof phone !== "string" ||
       !phone.trim() ||
-      (cannotAttendValue !== "true" && cannotAttendValue !== "false") ||
       !(aadhaar instanceof File)
     ) {
       return NextResponse.json(
@@ -43,8 +41,6 @@ export async function POST(request) {
         { status: 400 },
       );
     }
-
-    const cannotAttend = cannotAttendValue === "true";
 
     if (!process.env.EMAIL_USER || !process.env.EMAIL_PASS) {
       return NextResponse.json(
@@ -71,7 +67,6 @@ New Wedding RSVP
 
 Name: ${name.trim()}
 Phone: ${countryCode.trim()} ${phone.trim()}
-Attendance: ${cannotAttend ? "Unable to attend" : "Attending"}
       `,
       attachments: [
         {

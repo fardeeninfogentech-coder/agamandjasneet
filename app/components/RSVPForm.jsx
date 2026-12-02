@@ -258,7 +258,7 @@ export default function RSVPForm() {
           aria-labelledby="rsvp-success-title"
           className="fixed inset-0 z-[9999] flex items-center justify-center bg-[#261411]/55 p-5"
         >
-          <div className="w-full max-w-[340px] animate-[popupIn_0.3s_ease] rounded-[14px] border border-[#d8d2c4] bg-[#FFB6BF] px-6 py-8 text-center shadow-2xl">
+          <div className="w-full max-w-[340px] animate-[popupIn_0.3s_ease] rounded-[14px] border border-[#d8d2c4] bg-[#fff] px-6 py-8 text-center shadow-2xl">
 
             <div className="mb-2 text-[32px] text-[#15528A]">
               ♥

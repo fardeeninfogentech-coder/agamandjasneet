@@ -205,7 +205,7 @@ export default function Home() {
             </h2>
 
             <p className="text-[#15528A] font-playfair-display text-[17px] md:text-xl lg:text-3xl mt-4">
-              D/O <br /> Manjeet Sigh Kohli and Mother Paramjeet Kaur
+              D/O <br /> Sd. Manjeet Sigh Kohli and Sdn. Paramjeet Kaur
             </p>
 
             <h2 className="text-[#15528A] font-playfair-display text-center mt-4 text-4xl md:text-6xl lg:text-[100px] leading-tight font-medium">
@@ -214,7 +214,7 @@ export default function Home() {
             </h2>
 
             <p className="text-[#15528A] font-playfair-display text-[17px] md:text-xl lg:text-3xl mt-4">
-              S/O <br /> Mahinder Pal Singh and Mother Harneet Kaur
+              S/O <br /> Sd. Mahinder Pal Singh and Sdn. Harneet Kaur
             </p>
 
             <p className="text-[#15528A] font-playfair-display text-[17px] md:text-xl lg:text-3xl mt-8">

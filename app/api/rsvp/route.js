@@ -51,7 +51,7 @@ export async function POST(request) {
 
     await transporter.sendMail({
       from: `"Wedding RSVP" <${process.env.EMAIL_USER}>`,
-      to: "test@gmail.com",
+      to: "shaadijazzy@gmail.com",
       replyTo: process.env.EMAIL_USER,
       subject: `New Wedding RSVP — ${name.trim()}`,
       text: `

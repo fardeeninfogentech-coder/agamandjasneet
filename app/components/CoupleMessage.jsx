@@ -1,7 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import RSVPForm from "./RSVPForm";
-import Wardrobe from "./Wardrobe";
 export default function CoupleMessage() {
   const [isRSVPOpen, setIsRSVPOpen] = useState(false);
 
@@ -31,12 +30,12 @@ export default function CoupleMessage() {
         </h2>
         <div className="relative flex flex-col items-center mt-12 md:mt-12 lg:mt-20 3xl:mt-30">
           <h2 className=" text-[#15528A] text-left text-xl md:text-4xl lg:text-[68px] 3xl:text-[78px] pl-64 md:pl-114 lg:pl-210 3xl:pl-280 md:mt-2 lg:mt-3 3xl:mt-5 flex flex-col justify-end ">
-            <span className="jacques-francois">JASNEET</span>
+            <span className="jacques-francois">AGAM</span>
             <span className="lavishly-yours-regular opacity-50 text-[#6CB9FF] text-5xl md:text-7xl lg:text-[150px] tracking-widest -mt-6 pl-5 md:-mt-9 md:pl-10 lg:-mt-19 lg:pl-18">
               &
             </span>
             <span className="jacques-francois -mt-4 md:-mt-6 lg:-mt-10">
-              AGAM
+             JASNEET
             </span>
           </h2>
 
@@ -133,7 +132,14 @@ export default function CoupleMessage() {
           Explore the atmosphere, floral styling, and curated colour stories
           crafted for each chapter of our celebration.
         </h2>
-        <Wardrobe />
+       <div className="flex flex-col justify-center items-center mt-6">
+          <img
+                src="/assets/ladka_wardrobe.png"
+                alt="car"
+                className="w-80"
+              />
+       </div>
+        {/* <Wardrobe /> */}
         <div className="flex justify-center md:justify-end md:mt-2 md:pr-5 lg:pr-10 3xl:pr-30">
           <div className="">
             <h2 className="font-cormorant-upright font-semibold text-center text-3xl md:text-4xl lg:text-[64px] text-[#15528A] pt-15 md:leading-8 lg:leading-12 leading-normal">

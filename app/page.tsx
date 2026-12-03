@@ -44,7 +44,7 @@ export default function Home() {
   const events = [
     {
       title_ceremony: "Haldi and Mehndi",
-      image: "/assets/haldi.webp",
+      image: "/assets/mehandi_n2.webp",
       venue_address: <>Sunday, February 6th 2027<br />  Ramada Hotel  <br />Lucknow Rd, Junab Ganj, Lucknow, U.P<br /> 12:00 pm Onwards</>,
       link: "https://maps.app.goo.gl/ez2iTWd28mHctJSs7",
     },

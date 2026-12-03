@@ -141,7 +141,7 @@ export default function CoupleMessage() {
             </h2>
 
             <a
-              href="https://wa.me/919415056183"
+              href="https://wa.me/919839125524"
               target="_blank"
               className="flex flex-col-1 md:gap-0 gap-0 lg:gap-0 justify-center items-center md:not-first:mt-4"
             >
@@ -151,7 +151,22 @@ export default function CoupleMessage() {
                 className="h-10 w-10 md:w-10 md:h-10 lg:w-[42px] lg:h-[42px] 3xl:w-20 3xl:h-20"
               />
               <h2 className="font-cormorant font-semibold text-[19px] md:text-sm lg:text-[22px] text-[#15528A]">
-                +919415056183
+                +919839125524
+              </h2>
+            </a>
+
+             <a
+              href="https://wa.me/919918122031"
+              target="_blank"
+              className="flex flex-col-1 md:gap-0 gap-0 lg:gap-0 justify-center items-center"
+            >
+              <img
+                src="/assets/whatsapp.webp"
+                alt="icon"
+                className="h-10 w-10 md:w-10 md:h-10 lg:w-[42px] lg:h-[42px] 3xl:w-20 3xl:h-20"
+              />
+              <h2 className="font-cormorant font-semibold text-[19px] md:text-sm lg:text-[22px] text-[#15528A]">
+                +919918122031
               </h2>
             </a>
 

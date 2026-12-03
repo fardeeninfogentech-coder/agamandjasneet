@@ -15,12 +15,12 @@ const geistMono = Geist_Mono({
 
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://jasneetandagam.vercel.app/"),
+  metadataBase: new URL("https://agamandjasneet.vercel.app/"),
 
   openGraph: {
     title: "Picture abhi baaki hai, mere dost! ",
     description: "With love, laughter & a lifetime of us. Agam & Jasneet ❤️",
-    url: "https://jasneetandagam.vercel.app/",
+    url: "https://agamandjasneet.vercel.app/",
     siteName: "InviteArc",
     images: [
       {
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
 
  other: {
-    "og:image:secure_url": "https://jasneetandagam.vercel.app/og.jpg",
+    "og:image:secure_url": "https://agamandjasneet.vercel.app/og.jpg",
     "og:image:type": "image/jpg",
   },
 

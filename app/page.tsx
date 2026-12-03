@@ -45,15 +45,15 @@ export default function Home() {
     {
       title_ceremony: "Haldi and Mehndi",
       image: "/assets/haldi.webp",
-      venue_address: <>Sunday, February 6th 2027<br />  Ramada Hotel  <br /> Lucknow, Khambhar Khera, U.P<br /> 12:00 pm Onwards</>,
-      link: "https://maps.app.goo.gl/diwpsFwWqM1JhtyK9",
+      venue_address: <>Sunday, February 6th 2027<br />  Ramada Hotel  <br />Lucknow Rd, Junab Ganj, Lucknow, U.P<br /> 12:00 pm Onwards</>,
+      link: "https://maps.app.goo.gl/ez2iTWd28mHctJSs7",
     },
 
     {
       title_ceremony: "Sangeet",
       image: "/assets/sangeet.webp",
-      venue_address: <>Sunday, February 6th 2027<br />  Ramada Hotel  <br /> Lucknow, Khambhar Khera, U.P<br /> 8:00 pm Onwards</>,
-      link: "https://maps.app.goo.gl/diwpsFwWqM1JhtyK9",
+      venue_address: <>Sunday, February 6th 2027<br />  Ramada Hotel  <br />Lucknow Rd, Junab Ganj, Lucknow, U.P<br /> 8:00 pm Onwards</>,
+      link: "https://maps.app.goo.gl/ez2iTWd28mHctJSs7",
     },
 
     // {
@@ -162,11 +162,11 @@ export default function Home() {
           <h2 className="text-[#AE633A] text-center leading-tight text-xl md:text-5xl lg:text-[80px] pb-120
                           md:pb-350 lg:pb-470 3xl:pb-550 flex flex-col items-center gap-y-0 lg:gap-y-5">
 
-            <span className="font-playfair-display italic">Jasneet Kaur </span>
+            <span className="font-playfair-display italic">Agam Singh</span>
 
             <span className="font-playfair-display text-base md:text-2xl lg:text-[38px] tracking-widest font-cormorant italic">WEDS</span>
 
-            <span className="font-playfair-display italic">Agam Singh</span>
+            <span className="font-playfair-display italic"> Jasneet Kaur</span>
 
           </h2>
 
@@ -181,13 +181,12 @@ export default function Home() {
               className="w-30 h-25 lg:w-45 lg:h-38 object-cover" />
 
             <h2 className="text-[#15528A] text-sm md:text-xl lg:text-3xl md:pt-8 font-playfair-display">
-              With the heavenly blessings of our late grandparents: <br /> Sdn. Parvinder Kaur & Sd. Harjit Singh Kohli
+             With the blessing of our lovely grand parents <br /> Sdn. Inderjeet kaur & Sd. Manak singh
             </h2>
 
             <hr className="w-16 lg:w-24 border-[#15528A] my-2 md:my-4" />
             <h2 className="text-[#15528A] text-[17px] md:text-lg lg:text-[26px] font-playfair-display">
-
-              The Kohli Family
+              The Bhatia Family
             </h2>
           </div>
 
@@ -201,20 +200,21 @@ export default function Home() {
             </p>
 
             <h2 className="text-[#15528A] font-playfair-display text-center mt-14 text-4xl md:text-6xl lg:text-[100px] leading-tight font-medium">
-              Jasneet Kaur
-            </h2>
-
-            <p className="text-[#15528A] font-playfair-display text-[17px] md:text-xl lg:text-3xl mt-4">
-              D/O <br /> Sd. Manjeet Sigh Kohli and Sdn. Paramjeet Kaur
-            </p>
-
-            <h2 className="text-[#15528A] font-playfair-display text-center mt-4 text-4xl md:text-6xl lg:text-[100px] leading-tight font-medium">
-              <span className="text-[#15528A] font-playfair-display text-center lg:mt-10 mt-0 text-4xl md:text-6xl lg:text-[100px] leading-tight">
-                & </span>   <br /> Agam Singh
+              Agam Singh
             </h2>
 
             <p className="text-[#15528A] font-playfair-display text-[17px] md:text-xl lg:text-3xl mt-4">
               S/O <br /> Sd. Mahinder Pal Singh and Sdn. Harneet Kaur
+            </p>
+
+            <h2 className="text-[#15528A] font-playfair-display text-center mt-4 text-4xl md:text-6xl lg:text-[100px] leading-tight font-medium">
+              <span className="text-[#15528A] font-playfair-display text-center lg:mt-10 mt-0 text-4xl md:text-6xl lg:text-[100px] leading-tight">
+                & </span>   <br /> Jasneet Kaur
+            </h2>
+
+            <p className="text-[#15528A] font-playfair-display text-[17px] md:text-xl lg:text-3xl mt-4">
+             
+               D/O <br /> Sd. Manjeet Sigh Kohli and Sdn. Paramjeet Kaur
             </p>
 
             <p className="text-[#15528A] font-playfair-display text-[17px] md:text-xl lg:text-3xl mt-8">

@@ -102,7 +102,7 @@ export default function CoupleMessage() {
               <p className="text-[14px] lg:text-[15px] md:leading-5 text-[#15528A] mt-1 jacques-francois">
                 Send Aadhar Card by this
                 <br /> week so we can book your hotel room.
-                <br /> At arrival give your name the the keys
+                <br /> At arrival give your name the keys
                 <br /> to your room will be provocative.
               </p>
             </div>
@@ -142,7 +142,10 @@ export default function CoupleMessage() {
         {/* <Wardrobe /> */}
         <div className="flex justify-center md:justify-end md:mt-2 md:pr-5 lg:pr-10 3xl:pr-30">
           <div className="">
-            <h2 className="font-cormorant-upright font-semibold text-center text-3xl md:text-4xl lg:text-[64px] text-[#15528A] pt-15 md:leading-8 lg:leading-12 leading-normal">
+            <h2 className="text-2xl md:text-2xl lg:text-[40px] text-center text-[#15528A] lg:leading-tight jacques-francois pt-15">
+          #Aggukijaggu
+        </h2>
+            <h2 className="font-cormorant-upright font-semibold text-center text-3xl md:text-4xl lg:text-[64px] text-[#15528A] pt-6 md:leading-8 lg:leading-12 leading-normal">
               Looking forward to <br className="hidden md:block" /> seeing you
             </h2>
 

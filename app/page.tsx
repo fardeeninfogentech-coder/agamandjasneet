@@ -233,7 +233,7 @@ export default function Home() {
               className="w-30 h-25 lg:w-45 lg:h-38 object-cover" />
 
             <h2 className="text-[#15528A] text-sm md:text-xl lg:text-3xl md:pt-8 font-playfair-display">
-             With the blessing of our lovely grand parents <br /> Sdn. Inderjeet kaur & Sd. Manak singh
+             With the blessing of our lovely grand parents <br /> Sdn. Inderjeet Kaur & Sd. Manak Singh
             </h2>
 
             <hr className="w-16 lg:w-24 border-[#15528A] my-2 md:my-4" />

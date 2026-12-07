@@ -266,7 +266,7 @@ export default function Home() {
 
             <p className="text-[#15528A] font-playfair-display text-[17px] md:text-xl lg:text-3xl mt-4">
              
-               D/O <br /> Sd. Manjeet Sigh Kohli and Sdn. Paramjeet Kaur
+               D/O <br /> Sd. Manjeet Singh Kohli and Sdn. Paramjeet Kaur
             </p>
 
             <p className="text-[#15528A] font-playfair-display text-[17px] md:text-xl lg:text-3xl mt-8">

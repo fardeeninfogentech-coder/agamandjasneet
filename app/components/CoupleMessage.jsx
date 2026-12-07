@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import RSVPForm from "./RSVPForm";
+import Wardrobe from "./Wardrobe";
 export default function CoupleMessage() {
   const [isRSVPOpen, setIsRSVPOpen] = useState(false);
 
@@ -132,13 +133,14 @@ export default function CoupleMessage() {
           Explore the atmosphere, floral styling, and curated colour stories
           crafted for each chapter of our celebration.
         </h2>
-       <div className="flex flex-col justify-center items-center mt-6">
+         <Wardrobe />
+       {/* <div className="flex flex-col justify-center items-center mt-6">
           <img
                 src="/assets/ladka_wardrobe.png"
                 alt="car"
                 className="w-80"
               />
-       </div>
+       </div> */}
         {/* <Wardrobe /> */}
         <div className="flex justify-center md:justify-end md:mt-2 md:pr-5 lg:pr-10 3xl:pr-30">
           <div className="">

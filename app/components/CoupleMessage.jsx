@@ -103,7 +103,7 @@ export default function CoupleMessage() {
                 Send Aadhar Card by this
                 <br /> week so we can book your hotel room.
                 <br /> At arrival give your name the keys
-                <br /> to your room will be provocative.
+                <br /> to your room will be provided.
               </p>
             </div>
             <div className="flex flex-col items-center justify-center text-center">
